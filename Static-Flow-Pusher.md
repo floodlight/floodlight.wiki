@@ -62,7 +62,7 @@ The code below will insert a flow from h2 to h3 and one from h3 to h2.
         	conn.close()
         	return ret
 
-	pusher = StaticFlowPusher("<insert_controller_ip")
+	pusher = StaticFlowPusher("insert_controller_ip")
 
 	flow1 = { 
     	'switch':"00:00:00:00:00:00:00:01",
