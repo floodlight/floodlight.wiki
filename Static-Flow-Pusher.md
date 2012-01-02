@@ -26,7 +26,7 @@ Static Flow Pusher can we scripted using simple python code to control a network
 
 The code below will insert a flow from h2 to h3 and one from h3 to h2.
 
-'
+<pre>
 import httplib
 import json
 
@@ -86,7 +86,7 @@ flow2 =	{
 
 pusher.set(flow1)
 pusher.set(flow2)
-'
+</pre>
 
 To test this out, run a pingtest in the mininet vm (note: you may want to disable the learning switch and other routing code in advance to make sure your static flows are taken).
 
