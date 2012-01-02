@@ -62,9 +62,9 @@ class StaticFlowPusher(object):
         conn.close()
         return ret
 
-pusher = StaticFlowPusher("<insert_controller_ip")
+ pusher = StaticFlowPusher("<insert_controller_ip")
 
-flow1 = {
+ flow1 = { 
     'switch':"00:00:00:00:00:00:00:01",
     "name":"flow-mod-1",
     "cookie":"0",
@@ -74,7 +74,7 @@ flow1 = {
     "actions":"output=flood"
     }
 
-flow2 =	{
+ flow2 =	{
     'switch':"00:00:00:00:00:00:00:01",
     "name":"flow-mod-2",
     "cookie":"0",
@@ -84,8 +84,8 @@ flow2 =	{
     "actions":"output=flood"
     }
 
-pusher.set(flow1)
-pusher.set(flow2)
+ pusher.set(flow1)
+ pusher.set(flow2)
 </pre>
 
 To test this out, run a pingtest in the mininet vm (note: you may want to disable the learning switch and other routing code in advance to make sure your static flows are taken).
