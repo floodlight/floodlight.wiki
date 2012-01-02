@@ -21,7 +21,8 @@ curl http://<controller_ip>:8080/wm/core/switch/1/flow/json;
 === Using Static Flow Pusher in practice === 
 
 Static Flow Pusher can we scripted using simple python code to control a network.  As an example, set up a simple network in a mininet vm after starting the floodlight controller.  The default topology is one switch (s1) and two hosts connected to it (h2 and h3).
-<code> sudo mn --controller=remote --ip=<controller ip> --port=6633 </code>
+
+<pre> sudo mn --controller=remote --ip=<controller ip> --port=6633 </pre>
 
 The code below will insert a flow from h2 to h3 and one from h3 to h2.
 
