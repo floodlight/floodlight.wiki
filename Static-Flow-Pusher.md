@@ -1,14 +1,14 @@
-=== What is Static Flow Pusher? === 
+### What is Static Flow Pusher? ###
 
 Static Flow Pusher is a Floodlight module, exposed via REST API, that allows a user to manually insert flows into an OpenFlow network.
 
-=== Proactive vs Reactive flow insertion ===
+### Proactive vs Reactive flow insertion ###
 
 OpenFlow supports two methods of flow insertion: proactive and reactive.  Reactive flow insertion occurs when a packet reaches an OpenFlow switch without a matching flow.  The packet is sent to the controller, which evaluates it, adds the appropriate flows, and lets the switch continue its forwarding.  Alternatively, flows can be inserted proactively by the controller in switches before packets arrive.
 
 Floodlight supports both mechanisms of flow insertion. Static Flow Pusher is generally useful for proactive flow insertion.
 
-=== How to use it? ===
+### How to use it? ###
 
 Static Flow Pusher is accessible via a REST api so there are multiple ways to access it.  For example, to insert a flow on switch 1 that takes packets from port 1 and outputs them on port 2, you can simply use a curl command.  The second command will dump the flow so you can see it set.
 
@@ -18,7 +18,7 @@ curl -d '{"switch": "00:00:00:00:00:00:00:01", "name":"flow-mod-1", "cookie":"0"
 curl http://<controller_ip>:8080/wm/core/switch/1/flow/json;
 </pre>
 
-=== Using Static Flow Pusher in practice === 
+### Using Static Flow Pusher in practice ###
 
 Static Flow Pusher can we scripted using simple python code to control a network.  As an example, set up a simple network in a mininet vm after starting the floodlight controller.  The default topology is one switch (s1) and two hosts connected to it (h2 and h3).
 
