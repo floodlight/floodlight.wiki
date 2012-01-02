@@ -13,7 +13,7 @@ Floodlight supports both mechanisms of flow insertion. Static Flow Pusher is gen
 Static Flow Pusher is accessible via a REST api so there are multiple ways to access it.  For example, to insert a flow on switch 1 that takes packets from port 1 and outputs them on port 2, you can simply use a curl command.  The second command will dump the flow so you can see it set.
 
 <pre>
-curl -d '{"switch": "00:00:00:00:00:00:00:01", "name":"flow-mod-1", "cookie":"0", "priority":"32768", "ingress-port":"1","active":"true", "actions":"output=2"}' http://<controller_ip>:8080/wm/core/staticflowentrypusher/json
+curl -d '{"switch": "00:00:00:00:00:00:00:01", "name":"flow-mod-1", "cookie":"0", "priority":"32768", "ingressport":"1","active":"true", "actions":"output=2"}' http://<controller_ip>:8080/wm/core/staticflowentrypusher/json
 
 curl http://<controller_ip>:8080/wm/core/switch/1/flow/json;
 </pre>
