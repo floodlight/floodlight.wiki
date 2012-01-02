@@ -10,7 +10,37 @@ curl http://192.168.110.2:8080/wm/core/controller/switches/json
 
 Other functions available via REST:
 {|
-|!URI || !Description || !Arguments  
+! URI 
+! Description
+! Arguments
+|- 
+| /wm/core/switch/all/*statType*/json 
+| Retrieve aggregate stats across all switches 
+| *statType*: port, queue, flow, aggregate, desc, table, features, host
+|-
+| /wm/core/switch/*switchId*/*statType*/json 
+| Retrieve per switch stats 
+| *switchId*: Valid Switch DPID (XX:XX:XX:XX:XX:XX:XX:XX) *statType*: port, queue, flow, aggregate, desc, table, features, host
+|-
+| /wm/core/controller/switches/json 
+| List of all switch DPIDs connected to the controller 
+| none
+|-
+| /wm/core/controller/switchclusters/json 
+| List of all switch clusters connected to the controller 
+| none
+|-
+| /wm/core/counter/*counterTitle*/json 
+| List of global traffic counters in the controller (across all switches) 
+| *counterTitle*: "all" or something of the form DPID\__Port#_{_}OFEvent{_}{_}L3/4_\_Type. See CounterStore.java for details. 
+|-
+| /wm/core/counter/*switchId*/*counterTitle*/json 
+| List of traffic counters per switch 
+| *switchId*: Valid Switch DPID CounterTitle: see above 
+|-
+| /wm/core/memory/json 
+| Current controller memory usage 
+| none   
 |}
 
 
