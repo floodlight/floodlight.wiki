@@ -62,7 +62,7 @@ class StaticFlowPusher(object):
         conn.close()
         return ret
 
-pusher = StaticFlowPusher('<insert_controller_ip')
+pusher = StaticFlowPusher("<insert_controller_ip")
 
 flow1 = {
     'switch':"00:00:00:00:00:00:00:01",
