@@ -1,2 +1,2 @@
 Looking for the Floodlight wiki?  It has been moved here:
-http://www.openflowhub.org/display/floodlightcontroller/
+http://www.projectfloodlight.org/documentation/
